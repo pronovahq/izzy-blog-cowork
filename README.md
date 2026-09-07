@@ -26,3 +26,7 @@ Then install the `izzy-blog-cowork` plugin from the marketplace.
 .claude-plugin/marketplace.json  # marketplace manifest
 izzy-blog/                       # the plugin
 ```
+
+---
+
+Built by [Izzy Aly](https://github.com/iiizzzyyy) at [PromptMetrics](https://github.com/promptmetrics).
